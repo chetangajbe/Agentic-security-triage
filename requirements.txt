@@ -1,0 +1,7 @@
+langchain
+langchain-anthropic
+langchain-community
+msal
+requests
+python-dotenv
+pyad  # For local AD or use 'azure-identity' for Entra ID
